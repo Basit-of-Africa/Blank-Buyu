@@ -1,39 +1,38 @@
-
 # Buyū - Learn. Discover. Invest Halal.
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Welcome to Buyū, a Next.js application designed for Halal investments. This project is built with Next.js, TypeScript, and Tailwind CSS, providing a modern and efficient development experience.
 
 ## Getting Started
 
-First, run the development server:
+To get the development server running, execute the following command:
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Once the server is running, you can view the application by opening the web preview in your IDE.
 
-You can start editing the page by modifying `src/app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [ESLint](https://eslint.org/) to identify and report on patterns found in ECMAScript/JavaScript code.
+Here's a brief overview of the key files and directories in this project:
+
+- **`.idx/dev.nix`**: Defines the development environment using Nix. This file ensures that all developers have a consistent set of tools and dependencies.
+- **`src/app/layout.tsx`**: The root layout of the application. All pages are rendered within this layout.
+- **`src/app/page.tsx`**: The main page of the application.
+- **`public/`**: Contains static assets such as images and fonts.
+- **`package.json`**: Lists the project's dependencies and defines the available scripts.
+- **`tailwind.config.ts`**: The configuration file for Tailwind CSS.
 
 ## Environment Configuration
 
-This project uses [IDX](https://developers.google.com/idx) to define and manage the development environment. The configuration is located in the `.idx/dev.nix` file. This file ensures a reproducible and consistent environment for all developers.
+This project uses IDX to define and manage the development environment. The configuration is located in the `.idx/dev.nix` file. This approach ensures a reproducible and consistent environment for all developers.
 
-To learn more about how to customize your environment, see the [IDX documentation](https://developers.google.com/idx/guides/customize-idx-env).
+For more information on how to customize the environment, please refer to the [IDX documentation](https://developers.google.com/idx/guides/customize-idx-env).
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+To learn more about the technologies used in this project, please visit the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- [Next.js Documentation](https://nextjs.org/docs)
+- [React Documentation](https://react.dev/)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
